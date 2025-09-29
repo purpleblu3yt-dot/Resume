@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralph's Resume</title>
+      <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        @media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;   /* stack instead of side-by-side */
+    }
+
+    article, aside {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a img {
+        width: 35px; /* smaller icons on mobile */
+    }
+}
+
+    </style>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: #333; background-image: url('background/5586324.jpg'); 
+             background-size: cover; 
+             background-repeat: no-repeat; 
+             background-position: center; 
+             background-attachment: fixed; 
+             margin: 0; 
+             padding: 0;">
+
+    <!-- Header -->
+    <header style="background: linear-gradient(to right, #3d1a44, #830f66); color: #ffffff; padding: 20px; text-align: center; font-size: larger;">
+        <h1 style="margin: 0; font-size: 2.5em;">Ralph's Resume</h1>
+        <p style="margin: 10px 0 0 0; font-size: 1.1em;">(PERFORMANCE TASK)</p>
+        
+        <!-- Navigation -->
+        <nav style="margin-top: 20px; background-color: rgba(255, 255, 255, 0.1); padding: 10px; border-radius: 100px;">
+            <a href="index.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/house-chimney-solid-full.svg" alt="home" style="width: 50px;"></a>    
+            <a href="education.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/user-graduate-solid-full.svg" alt="education" style="width: 50px;"></a>
+            <a href="skills.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/screwdriver-wrench-solid-full.svg" alt="portfolio" style="width: 50px;"></a>
+            <a href="portfolio.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/briefcase-solid-full.svg" alt="home" style="width: 50px;"></a>
+            <a href="#contact" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/address-book-solid-full (1).svg" alt="contact" style="width: 50px;"></a>
+        </nav>
+    </header>
+
+    <!-- Main container -->
+    <div style="display: flex; justify-content: center; margin: 2% auto; max-width: 1000px; width: 90%; font-size: x-large;">
+
+        <!-- Main content -->
+        <article style="flex: 1; padding: 20px; background: linear-gradient(to right,#ee7bcb63, #b447cf); border-radius: 30px; box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1); color: white; text-align: center;">
+            
+            <h1 style="color: #ffffff; border-bottom: 2px solid #3a0227; padding-bottom: 10px; margin-bottom: 30px;">My Skills</h1>
+            
+            <!-- HTML -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right,  #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500;">
+                <h2 style="color: #d5e223; margin-top: 0;">HTML</h2>
+                <img src="skills images/html.png" alt="HTML" style="width: 80%; max-width: 300px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>I am currently at around <b>30%</b> progress in learning HTML. I can already create the basic structure of a webpage, including headings, 
+                paragraphs, lists, links, and images. I also know how to apply simple attributes, organize content with sections, and use semantic tags. 
+                While I am still improving, I am eager to expand my knowledge and eventually build more advanced and professional websites.</p>
+                <div style="background: #8431aa; padding: 15px; margin: 20px auto; border-radius: 30px; width: 60%; max-width: 300px;">
+                    <label for="html" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">HTML:</label>
+                    <progress id="html" value="30" max="100" style="width: 100%; height: 1.5rem;">30%</progress>
+                    <span style="display: block; margin-top: 0.25rem;">30%</span>
+                </div>
+            </section>
+            
+            <!-- CSS -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500;">
+                <h2 style="color: #d5e223; margin-top: 0;">CSS</h2>
+                <img src="skills images/css.png" alt="CSS" style="width: 80%; max-width: 300px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>My progress in CSS is still at the early stages, around <b>9%</b>. I have started learning how to style text, adjust colors, 
+                and format sections of a webpage. I also understand how to apply basic layouts and background styles. With practice, 
+                I aim to master positioning, flexbox, and responsive design.</p>
+                <div style="background: #8431aa; padding: 15px; margin: 20px auto; border-radius: 30px; width: 60%; max-width: 300px;">
+                    <label for="css" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">CSS:</label>
+                    <progress id="css" value="9" max="100" style="width: 100%; height: 1.5rem;">9%</progress>
+                    <span style="display: block; margin-top: 0.25rem;">9%</span>
+                </div>
+            </section>
+
+            <!-- JavaScript -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right,  #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500;">
+                <h2 style="color: #d5e223; margin-top: 0;">JavaScript</h2>
+                <img src="skills images/javascript.png" alt="JavaScript" style="width: 80%; max-width: 300px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>My current JavaScript progress is around <b>3%</b>. I am beginning to understand how JavaScript can add interactivity to web pages. 
+                So far, I’ve explored basic concepts like variables, simple functions, and how scripts are connected to HTML. 
+                As I continue, I want to build a solid foundation to create dynamic websites.</p>
+                <div style="background: #8431aa; padding: 15px; margin: 20px auto; border-radius: 30px; width: 60%; max-width: 300px;">
+                    <label for="js" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">JavaScript:</label>
+                    <progress id="js" value="3" max="100" style="width: 100%; height: 1.5rem;">3%</progress>
+                    <span style="display: block; margin-top: 0.25rem;">3%</span>
+                </div>
+            </section>
+
+            <!-- Java -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500;">
+                <h2 style="color: #d5e223; margin-top: 0;">Java</h2>
+                <img src="skills images/java.png" alt="Java" style="width: 80%; max-width: 300px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>I am just starting with Java, at around <b>5%</b> progress. I’ve learned how Java is used in creating applications and how its syntax works. 
+                My current focus is on understanding the basics like variables, loops, and classes. 
+                Over time, I plan to strengthen my knowledge and explore Java projects.</p>
+                <div style="background: #8431aa; padding: 15px; margin: 20px auto; border-radius: 30px; width: 60%; max-width: 300px;">
+                    <label for="java" style="display: block; margin-bottom: 0.5rem; font-weight: bold;">Java:</label>
+                    <progress id="java" value="5" max="100" style="width: 100%; height: 1.5rem;">5%</progress>
+                    <span style="display: block; margin-top: 0.25rem;">5%</span>
+                </div>
+            </section>
+
+        </article>
+    </div>
+
+   <footer id="contact" style="background: linear-gradient(to right, #300130, #880c82); color: white; text-align: center; padding: 25px; margin-top: 30px; border-top: 5px solid #ffffff;">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 20px;">
+                
+                <!-- About -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">About Me</h3>
+                    <p style="font-size: 0.9em;">I am a student passionate about technology, design, and learning new skills.</p>
+                </div>
+                
+                <!-- Quick links -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Quick Links</h3>
+                    <p><a href="https://www.facebook.com/ralph.fuentes.329788" style="color: #ecf0f1; text-decoration: none;">Facebook</a></p>
+                    <p><a href="https://www.instagram.com/ralphf_0" style="color: #ecf0f1; text-decoration: none;">Instagram</a></p>
+               
+                </div>
+                
+                <!-- Contact -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Contact</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>Email: fuentesralph906@gmail.com</li>
+                    
+                    </ul>
+                </div>
+            </div>
+            
+            <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: 20px 0;">
+            
+            <p style="margin: 0; font-size: 0.9em;">© 2025 Ralph's Resume. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    </body>
+    </html>

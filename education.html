@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralph's Resume</title>
+    
+      <style>
+        /* Reset + box-sizing */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden; /* prevents tiny right-side gap */
+            box-sizing: border-box;
+        }
+        *, *::before, *::after { box-sizing: inherit; }
+
+        html { scroll-behavior: smooth; }
+
+        /* Header */
+        header {
+            width: 100%;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /* Navigation — icons constrained so they don't force overflow */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            background-color: rgba(255,255,255,0.08);
+            padding: 10px;
+            border-radius: 100px;
+            box-sizing: border-box;
+        }
+        nav a { display: inline-block; margin: 0 8px; }
+        nav a img { width: 50px; height: auto; display: block; max-width: 100%; }
+
+        /* Main container: centered and constrained */
+        .main-container {
+            display: flex;
+            width: min(1200px, 92%);
+            margin: 20px auto;           /* centers the container */
+            gap: 20px;
+            justify-content: center;     /* center children horizontally */
+            align-items: flex-start;
+            font-size: x-large;
+            box-sizing: border-box;
+        }
+
+        /* Allow flex children to shrink to avoid overflow */
+        article { flex: 5; min-width: 0; box-sizing: border-box; }
+        aside   { flex: 1.2; min-width: 0; box-sizing: border-box; }
+
+        /* Responsive: stacks on small screens */
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+                width: calc(100% - 2rem);
+                padding: 0 1rem;
+            }
+
+            article, aside {
+                width: 100% !important;
+                margin-bottom: 20px;
+            }
+
+            nav a img {
+                width: 36px; /* smaller icons on mobile */
+            }
+        }
+    </style>
+
+    </style>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: #333; 
+background-image: url('background/5586324.jpg'); 
+             background-size: cover; 
+             background-repeat: no-repeat; 
+             background-position: center; 
+             background-attachment: fixed; 
+             margin: 0; 
+             padding: 0;">
+
+    <!-- Header -->
+    <header style="background: linear-gradient(to right, #3d1a44, #830f66); color: #ffffff; padding: 20px; text-align: center; font-size: larger;">
+        <h1 style="margin: 0; font-size: 2.5em;">Ralph's Resume</h1>
+        <p style="margin: 10px 0 0 0; font-size: 1.1em;">(PERFORMANCE TASK)</p>
+        
+        <!-- Navigation -->
+       <nav style="margin-top: 20px; background-color: rgba(255, 255, 255, 0.1); padding: 10px; border-radius: 100px;">
+            <a href="index.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/house-chimney-solid-full.svg" alt="home" style="width: 50px;"></a>    
+            <a href="education.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/user-graduate-solid-full.svg" alt="education" style="width: 50px;"></a>
+            <a href="skills.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/screwdriver-wrench-solid-full.svg" alt="portfolio" style="width: 50px;"></a>
+            <a href="portfolio.html" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/briefcase-solid-full.svg" alt="home" style="width: 50px;"></a>
+            <a href="#contact" style="color: white; text-decoration: none; margin: 0 15px; font-weight: bold;"><img src="icon images/address-book-solid-full (1).svg" alt="contact" style="width: 50px;"></a>
+        </nav>
+    </header>
+
+    <!-- Main container -->
+    <div style="display: flex; justify-content: center; margin: 2% auto; max-width: 1200px; width: 90%; font-size: x-large;">
+
+        <!-- Article -->
+        <article style="flex: 1; padding: 20px; background: linear-gradient(to right,#ee7bcb63, #b447cf); border-radius: 30px; box-shadow: 0 2px 10px rgba(255, 255, 255, 0.1); color: white; text-align: center;">
+            
+            <h1 style="color: #ffffff; border-bottom: 2px solid #3a0227; padding-bottom: 10px; margin-bottom: 30px;">My Schools</h1>
+            
+            <!-- STI -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500; text-align: center;">
+                <h2 style="color: #d5e223; margin-top: 0;">STI COLLEGE SAN JOSE DEL MONTE</h2>
+                <img src="school images/Sti.png" alt="STI" style="width: 80%; max-width: 400px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>I am currently studying at STI College San Jose del Monte as a Senior High School student. I am eager to learn and dedicated to improving my skills. 
+                I look forward to doing my best in both academics and personal growth, preparing myself for future opportunities and challenges.</p>
+            </section>
+            
+            <!-- NHC -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500; text-align: center;">
+                <h2 style="color: #d5e223; margin-top: 0;">NHC HIGH SCHOOL</h2>
+                <img src="school images/NHCHS.png" alt="NHC" style="width: 80%; max-width: 400px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>I completed my Junior High School education at NHC High School from 2021 to 2025. During my time there, 
+                I gained valuable knowledge and experiences that helped me grow academically and personally, preparing me for my Senior High journey.</p>
+            </section>
+
+            <!-- Imelda -->
+            <section style="margin-bottom: 30px; padding: 20px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 8px; border-top: 4px solid #e4f500; text-align: center;">
+                <h2 style="color: #d5e223; margin-top: 0;">IMELDA ELEMENTARY SCHOOL</h2>
+                <img src="school images/imelda.jpg" alt="IMELDA" style="width: 80%; max-width: 400px; height: auto; border-radius: 15px; margin: 15px 0;">
+                <p>I studied at Imelda Elementary School from 2015 to 2021. Those years built the foundation of my learning, 
+                where I developed discipline, curiosity, and the basic skills that continue to guide me in my academic journey.</p>
+            </section>
+
+        </article>
+    </div>
+
+    <footer id="contact" style="background: linear-gradient(to right, #300130, #880c82); color: white; text-align: center; padding: 25px; margin-top: 30px; border-top: 5px solid #ffffff;">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 20px;">
+                
+                <!-- About -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">About Me</h3>
+                    <p style="font-size: 0.9em;">I am a student passionate about technology, design, and learning new skills.</p>
+                </div>
+                
+                <!-- Quick links -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Quick Links</h3>
+                    <p><a href="https://www.facebook.com/ralph.fuentes.329788" style="color: #ecf0f1; text-decoration: none;">Facebook</a></p>
+                    <p><a href="https://www.instagram.com/ralphf_0" style="color: #ecf0f1; text-decoration: none;">Instagram</a></p>
+                </div>
+                
+                <!-- Contact -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Contact</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>Email: fuentesralph906@gmail.com</li>
+
+                    </ul>
+                </div>
+            </div>
+            
+            <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: 20px 0;">
+            
+            <p style="margin: 0; font-size: 0.9em;">© 2025 Ralph's Resume. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>

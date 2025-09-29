@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ralph's Resume</title>
+
+    <style>
+        /* Reset + box-sizing */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden; /* prevents tiny right-side gap */
+            box-sizing: border-box;
+        }
+        *, *::before, *::after { box-sizing: inherit; }
+
+        html { scroll-behavior: smooth; }
+
+        /* Header */
+        header {
+            width: 100%;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /* Navigation — icons constrained so they don't force overflow */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            background-color: rgba(255,255,255,0.08);
+            padding: 10px;
+            border-radius: 100px;
+            box-sizing: border-box;
+        }
+        nav a { display: inline-block; margin: 0 8px; }
+        nav a img { width: 50px; height: auto; display: block; max-width: 100%; }
+
+        /* Main container: centered and constrained */
+        .main-container {
+            display: flex;
+            width: min(1200px, 92%);
+            margin: 20px auto;           /* centers the container */
+            gap: 20px;
+            justify-content: center;     /* center children horizontally */
+            align-items: flex-start;
+            font-size: x-large;
+            box-sizing: border-box;
+        }
+
+        /* Allow flex children to shrink to avoid overflow */
+        article { flex: 5; min-width: 0; box-sizing: border-box; }
+        aside   { flex: 1.2; min-width: 0; box-sizing: border-box; }
+
+        /* Responsive: stacks on small screens */
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+                width: calc(100% - 2rem);
+                padding: 0 1rem;
+            }
+
+            article, aside {
+                width: 100% !important;
+                margin-bottom: 20px;
+            }
+
+            nav a img {
+                width: 36px; /* smaller icons on mobile */
+            }
+        }
+    </style>
+</head>
+<body style="font-family: Arial, sans-serif, serif, Helvetica; line-height: 1.5; color: #333;
+             background-image: url('background/5586324.jpg');
+             background-size: cover;
+             background-repeat: no-repeat;
+             background-position: center;
+             background-attachment: fixed;">
+
+    <!-- Header with navigation -->
+    <header style="background: linear-gradient(to right, #3d1a44, #830f66); color: #ffffff; padding: 20px; text-align: center; font-size: larger;">
+        <h1 style="margin: 0; font-size: 2.5em;">Ralph's Resume</h1>
+        <p style="margin: 10px 0 0 0; font-size: 1.1em;">(PERFORMANCE TASK)</p>
+
+        <!-- Navigation menu -->
+        <nav>
+            <a href="index.html" style="color: white; text-decoration: none; font-weight: bold;">
+                <img src="icon images/house-chimney-solid-full.svg" alt="home">
+            </a>
+            <a href="education.html" style="color: white; text-decoration: none; font-weight: bold;">
+                <img src="icon images/user-graduate-solid-full.svg" alt="education">
+            </a>
+            <a href="skills.html" style="color: white; text-decoration: none; font-weight: bold;">
+                <img src="icon images/screwdriver-wrench-solid-full.svg" alt="portfolio">
+            </a>
+            <a href="portfolio.html" style="color: white; text-decoration: none; font-weight: bold;">
+                <img src="icon images/briefcase-solid-full.svg" alt="portfolio">
+            </a>
+            <a href="#contact" style="color: white; text-decoration: none; font-weight: bold;">
+                <img src="icon images/address-book-solid-full (1).svg" alt="contact">
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main container with article and sidebar -->
+    <div class="main-container">
+
+        <!-- Main content area -->
+        <article style="padding: 20px; background: linear-gradient(to right, #ee7bcb63, #b447cf); border-radius: 30px;
+                       box-shadow: 0 2px 10px rgba(199, 44, 44, 0.1); color: white; text-align: center; font-size: x-large;">
+            <h1 style="color: #ffffff; border-bottom: 2px solid #3a0227; padding-bottom: 10px;">About Me</h1>
+
+            <!-- About section -->
+            <section style="margin-bottom: 30px; padding: 15px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 4px; border-top: 4px solid #e4f500; text-align: center; font-size: x-large;">
+                <h2 style="color: #d5e223; margin-top: 0;">Personal Information</h2>
+                <img src="profile images/profie.jpg" alt="Profile Picture"
+                     style="width: 150px; height: 150px; border-radius: 200%; box-shadow: 0 5px 50px rgb(182, 85, 228);">
+                <p><b>Name:</b> Ralph Lawrence Benedict P. Fuentes</p>
+                <p><b>Birthdate:</b> January 2, 2009</p>
+                <p><b>Email:</b> fuentesralph906@gmail.com</p>
+                <p><b>Address:</b> Manila, Philippines</p>
+            </section>
+
+            <!-- Education section -->
+            <section style="margin-bottom: 30px; padding: 15px; background: linear-gradient(to right,  #3108239d, #8f1861); border-radius: 4px; border-top: 4px solid #e4f500; text-align: center; font-size: x-large;">
+                <h2 style="color: #d5e223; margin-top: 0;">Education</h2>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li>⭐ 2025: Senior High School at [STI College San Jose Del Monte]</li>
+                    <li>⭐ 2021–2025: Junior High School at [NHC High School]</li>
+                    <li>⭐ 2015–2021: Elementary at [Imelda Elementary School]</li>
+                </ul>
+            </section>
+
+            <!-- Skills section -->
+            <section style="margin-bottom: 30px; padding: 15px; background: linear-gradient(to right, #3108239d, #8f1861); border-radius: 4px; border-top: 4px solid #e4f500; text-align: center; font-size: x-large;">
+                <h2 style="color: #d5e223; margin-top: 0;">Skills</h2>
+                <ul style="list-style-position: inside; padding: 0; margin: 0; text-align: center;">
+                    <li>HTML & CSS Basics</li>
+                    <li>Time Management</li>
+                    <li>Critical Thinking</li>
+                    <li>Teamwork</li>
+                    <li>Creativity</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Sidebar / Aside -->
+        <aside style="background: linear-gradient(to right, #6205756e, #a544bd93); border-radius: 30px; box-shadow: 0 2px 10px rgba(197, 190, 190, 0.1); padding: 20px; color: white;">
+            <h2 style="color: #ffffff; border-bottom: 2px solid #fae100; padding-bottom: 10px;">Extra Information</h2>
+
+            <!-- Hobbies -->
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <h3 style="color: #ffffff; margin-top: 0;">Hobbies</h3>
+                <ul>
+                    <li>Playing Basketball</li>
+                    <li>Drawing</li>
+                    <li>Gaming</li>
+                    <li>Watching Anime</li>
+                </ul>
+            </div>
+
+            <!-- Achievements -->
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <h3 style="color: #ffffff; margin-top: 0;">Achievements</h3>
+                <ol>
+                    <li>Best in Math 2023</li>
+                    <li>Science Quiz Bee Finalist</li>
+                    <li>Perfect Attendance Award</li>
+                </ol>
+            </div>
+
+            <!-- Progress -->
+            <h2 style="color: #f7f9ff; border-bottom: 2px solid #fae100; padding-bottom: 0.5rem;">My Progress</h2>
+
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <label for="html" style="display: block; margin-bottom: 0.5rem; font-weight: bold;"><i>HTML:</i></label>
+                <progress id="html" value="30" max="100" style="width: 100%; height: 1.5rem;">30%</progress>
+                <span style="display: block; text-align: right; margin-top: 0.25rem;">30%</span>
+            </div>
+
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <label for="css" style="display: block; margin-bottom: 0.5rem; font-weight: bold;"><i>CSS:</i></label>
+                <progress id="css" value="9" max="100" style="width: 100%; height: 1.5rem;">9%</progress>
+                <span style="display: block; text-align: right; margin-top: 0.25rem;">9%</span>
+            </div>
+
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <label for="js" style="display: block; margin-bottom: 0.5rem; font-weight: bold;"><i>JavaScript:</i></label>
+                <progress id="js" value="3" max="100" style="width: 100%; height: 1.5rem;">3%</progress>
+                <span style="display: block; text-align: right; margin-top: 0.25rem;">3%</span>
+            </div>
+
+            <div style="background: #8431aa; padding: 15px; margin-bottom: 20px; border-radius: 5px;">
+                <label for="java" style="display: block; margin-bottom: 0.5rem; font-weight: bold;"><i>Java:</i></label>
+                <progress id="java" value="5" max="100" style="width: 100%; height: 1.5rem;">5%</progress>
+                <span style="display: block; text-align: right; margin-top: 0.25rem;">5%</span>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" style="background: linear-gradient(to right, #300130, #880c82); color: white; text-align: center; padding: 25px; margin-top: 30px; border-top: 5px solid #ffffff;">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 20px;">
+
+                <!-- About -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">About Me</h3>
+                    <p style="font-size: 0.9em;">I am a student passionate about technology, design, and learning new skills.</p>
+                </div>
+
+                <!-- Quick links -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Quick Links</h3>
+                    <p><a href="https://www.facebook.com/ralph.fuentes.329788" style="color: #ecf0f1; text-decoration: none;">Facebook</a></p>
+                    <p><a href="https://www.instagram.com/ralphf_0" style="color: #ecf0f1; text-decoration: none;">Instagram</a></p>
+                </div>
+
+                <!-- Contact -->
+                <div style="flex: 1; min-width: 200px; margin: 10px;">
+                    <h3 style="color: #e5ff00;">Contact</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li>Email: fuentesralph906@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr style="border: none; border-top: 1px solid rgba(255,255,255,0.2); margin: 20px 0;">
+
+            <p style="margin: 0; font-size: 0.9em;">© 2025 Ralph's Resume. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
